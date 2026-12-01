@@ -106,7 +106,7 @@ A real-time system that detects hand gestures via webcam using a CNN-LSTM archit
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/neha-tathe-12517a36a)
-[![Email](https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nehatatheedu@gmail.com)
+[![Email Me](https://img.shields.io/badge/Email%20Me-38BDF8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nehatatheedu@gmail.com?subject=Hello%20Neha%20-%20GitHub%20Profile&body=Hi%20Neha%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect.)
 
 </div>
 
