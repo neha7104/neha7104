@@ -89,14 +89,14 @@ A real-time system that detects hand gestures via webcam using a CNN-LSTM archit
 
 <div align="center">
 
-<!-- GitHub contribution streak -->
-<img src="https://streak-stats.demolab.com?user=neha7104&theme=nord&border=38bdf8&ring=38bdf8&fire=38bdf8" width="70%" alt="GitHub contribution streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=neha7104&show_icons=true&theme=nord&border_color=38bdf8&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neha7104&layout=compact&theme=nord&border_color=38bdf8&title_color=38bdf8&text_color=c9d1d9" width="48%" />
 
-<!-- GitHub profile trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=neha7104&no-frame=true&no-bg=true&theme=nord&column=7" width="90%" alt="GitHub profile trophies" />
+<img src="https://streak-stats.demolab.com?user=neha7104&theme=nord&border=38bdf8&ring=38bdf8&fire=38bdf8" width="70%" />
 
-<!-- GitHub activity graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neha7104&hide_border=true&bg_color=0D1117&color=38bdf8&line=38bdf8&point=ffffff&area=true" width="95%" alt="GitHub contribution activity graph" />
+<img src="https://github-profile-trophy.vercel.app/?username=neha7104&no-frame=true&no-bg=true&theme=nord&column=7" width="90%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=neha7104&hide_border=true&bg_color=0D1117&color=38bdf8&line=38bdf8&point=ffffff&area=true" width="95%" />
 
 </div>
 
