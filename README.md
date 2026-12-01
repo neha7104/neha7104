@@ -17,7 +17,7 @@
 
 ```ts
 const neha = {
-  title: "Aspiring Data Analyst",
+  title: "Aspiring Data Science & Analysis",
   stack: [
     "Python", "SQL", "DAX", "Power BI",
     "TensorFlow", "Keras", "MediaPipe", "OpenCV",
@@ -34,9 +34,9 @@ const neha = {
     "Data Science Training — Internshala",
     "Big Data Computing — NPTEL (Elite Certificate)"
   ],
-  status: "B.Tech, CSE @ RCERT Chandrapur (RTMNU, Nagpur) — 2022–2026",
+  status: "B.Tech, CSE @ RCERT Chandrapur (DBATU, Raigad) — 2022–2026",
   openTo: [
-    "Data Analyst Roles",
+    "Data Science & Analyst Roles",
     "Data Science Opportunities",
     "Freelance BI Projects"
   ]
