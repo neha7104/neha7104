@@ -4,12 +4,14 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Raw+Data+Into+Decisions;Power+BI+%7C+Python+%7C+SQL+%7C+DAX;Building+ML+Systems+That+Matter;Open+to+Data+Scientist+%26+Data+Analyst+Roles" alt="Typing SVG" />
 
-[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20Science%20%26%20Data%20Analyst%20Roles-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://linkedin.com/in/neha-tathe-12517a36a)
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20Analyst%20Roles-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://linkedin.com/in/neha-tathe-12517a36a)
 
 <img src="https://komarev.com/ghpvc/?username=neha7104&color=38bdf8&style=flat-square&label=Profile+Views" />
 <img src="https://img.shields.io/github/followers/neha7104?label=Followers&style=flat-square&color=38bdf8" />
 
 </div>
+
+<br/>
 
 <br/>
 
