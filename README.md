@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=220&section=header&text=Neha%20Tathe&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Aspiring%20Data%20Scientist%20%26%20Data%20Analyst&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=220&section=header&text=Neha%20Tathe&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Aspiring%20Data%20Analyst&descAlignY=55&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Raw+Data+Into+Decisions;Power+BI+%7C+Python+%7C+SQL+%7C+DAX;Building+ML+Systems+That+Matter;Open+to+Data+Scientist+%26+Data+Analyst+Roles" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+Raw+Data+Into+Decisions;Power+BI+%7C+Python+%7C+SQL+%7C+DAX;Building+ML+Systems+That+Matter;Open+to+Data+Analyst+Roles" alt="Typing SVG" />
 
 [![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Data%20Analyst%20Roles-38BDF8?style=for-the-badge&logo=github&logoColor=white)](https://linkedin.com/in/neha-tathe-12517a36a)
 
@@ -10,6 +10,8 @@
 <img src="https://img.shields.io/github/followers/neha7104?label=Followers&style=flat-square&color=38bdf8" />
 
 </div>
+
+<br/>
 
 <br/>
 
